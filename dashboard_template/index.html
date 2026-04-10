@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/summary.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand">Retailrocket Stream Analytics</div>
+      <div class="nav">
+        <a href="index.html" class="active">Overview</a>
+        <a href="live.html">Live Process</a>
+        <a href="results.html">Results &amp; Comparison</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <h1 id="hero-title"></h1>
+      <p id="hero-subtitle"></p>
+      <div class="highlights" id="highlights"></div>
+    </section>
+
+    <section class="cards" id="kpi-cards"></section>
+
+    <section class="flow">
+      <div class="flow-step">Retailrocket Data</div>
+      <div class="flow-step">Batch Split</div>
+      <div class="flow-step">File Stream</div>
+      <div class="flow-step">Structured Streaming</div>
+      <div class="flow-step">Batch Baseline</div>
+      <div class="flow-step">Validation</div>
+    </section>
+
+    <section class="grid-two">
+      <div class="panel">
+        <h2>Experiment Setup</h2>
+        <div id="setup-table"></div>
+      </div>
+      <div class="panel">
+        <h2>Validation Summary</h2>
+        <div id="validation-table"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/overview.js"></script>
+</body>
+</html>

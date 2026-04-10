@@ -1,0 +1,11 @@
+[prepare_batches] reading /home/momo/cloudcomputing/data/raw/retailrocket/events.csv
+[prepare_batches] loaded 2,756,101 rows
+[prepare_batches] wrote batch_000001.csv with 20,000 rows (1/138)
+[prepare_batches] wrote batch_000025.csv with 20,000 rows (25/138)
+[prepare_batches] wrote batch_000050.csv with 20,000 rows (50/138)
+[prepare_batches] wrote batch_000075.csv with 20,000 rows (75/138)
+[prepare_batches] wrote batch_000100.csv with 20,000 rows (100/138)
+[prepare_batches] wrote batch_000125.csv with 20,000 rows (125/138)
+[prepare_batches] wrote batch_000138.csv with 16,101 rows (138/138)
+[prepare_batches] wrote manifest to /home/momo/cloudcomputing/data/runs/full/manifest.json
+[prepare_batches] completed 138 batches in /home/momo/cloudcomputing/data/runs/full/batches

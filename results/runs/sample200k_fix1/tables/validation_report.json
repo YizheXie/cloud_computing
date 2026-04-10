@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-04-08T19:09:08.269660+00:00",
+  "overall_passed": true,
+  "reports": [
+    {
+      "query_name": "top_products",
+      "matched": true,
+      "expected_rows": 42660,
+      "actual_rows": 42660
+    },
+    {
+      "query_name": "funnel_metrics",
+      "matched": true,
+      "expected_rows": 3059,
+      "actual_rows": 3059
+    },
+    {
+      "query_name": "anomaly_windows",
+      "matched": true,
+      "expected_rows": 9263,
+      "actual_rows": 9263
+    },
+    {
+      "query_name": "category_hotness",
+      "matched": true,
+      "expected_rows": 199495,
+      "actual_rows": 199495
+    }
+  ]
+}

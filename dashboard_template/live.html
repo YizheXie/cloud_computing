@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Stream Processing</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/summary.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand">Retailrocket Stream Analytics</div>
+      <div class="nav">
+        <a href="index.html">Overview</a>
+        <a href="live.html" class="active">Live Process</a>
+        <a href="results.html">Results &amp; Comparison</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <h1 id="hero-title"></h1>
+      <p id="hero-subtitle"></p>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <div class="label">Current Batch</div>
+        <div class="value" id="current-batch"></div>
+        <div class="hint">Streaming state</div>
+      </div>
+      <div class="card">
+        <div class="label">Current Cumulative Rows</div>
+        <div class="value" id="current-rows"></div>
+        <div class="hint">Across queries</div>
+      </div>
+      <div class="card">
+        <div class="label">Current Query Throughput</div>
+        <div class="value" id="current-throughput"></div>
+        <div class="hint">Average</div>
+      </div>
+      <div class="card">
+        <div class="label">Current Trigger Latency</div>
+        <div class="value" id="current-trigger"></div>
+        <div class="hint">Average</div>
+      </div>
+      <div class="card">
+        <div class="label">Processed At</div>
+        <div class="value" id="processed-at"></div>
+        <div class="hint">Local time</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button class="button" id="play-toggle">Play</button>
+      <button class="button" id="jump-end">Jump to End</button>
+      <div class="speed-group">
+        <button data-speed="1">1x</button>
+        <button data-speed="2">2x</button>
+        <button data-speed="4">4x</button>
+        <button data-speed="8">8x</button>
+      </div>
+      <div class="slider-block">
+        <input id="batch-slider" type="range" min="0" max="0" step="1" value="0">
+        <span id="progress-text"></span>
+      </div>
+    </section>
+
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+
+    <section class="live-grid">
+      <div class="live-stack">
+        <div class="panel">
+          <h2>Query Status</h2>
+          <div id="query-table"></div>
+        </div>
+        <div class="panel">
+          <h2>Top Products</h2>
+          <div class="mini-grid" id="top-products-panel"></div>
+        </div>
+      </div>
+      <div class="live-stack">
+        <div class="panel">
+          <h2>Funnel</h2>
+          <div id="funnel-panel"></div>
+        </div>
+        <div class="panel">
+          <h2>Anomalies</h2>
+          <div id="anomalies-panel"></div>
+        </div>
+        <div class="panel">
+          <h2>Category Hotness</h2>
+          <div id="category-panel"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/live.js"></script>
+  <script src="assets/live_page.js"></script>
+</body>
+</html>

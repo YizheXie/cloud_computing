@@ -1,0 +1,12 @@
+[replay_batches] cleared /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input
+[replay_batches] copied batch_000001.csv (1/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000001.csv
+[replay_batches] copied batch_000002.csv (2/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000002.csv
+[replay_batches] copied batch_000003.csv (3/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000003.csv
+[replay_batches] copied batch_000004.csv (4/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000004.csv
+[replay_batches] copied batch_000005.csv (5/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000005.csv
+[replay_batches] copied batch_000006.csv (6/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000006.csv
+[replay_batches] copied batch_000007.csv (7/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000007.csv
+[replay_batches] copied batch_000008.csv (8/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000008.csv
+[replay_batches] copied batch_000009.csv (9/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000009.csv
+[replay_batches] copied batch_000010.csv (10/10) to /home/momo/cloudcomputing/data/runs/sample200k_fix1/stream_input/batch_000010.csv
+[replay_batches] completed replay of 10 batches

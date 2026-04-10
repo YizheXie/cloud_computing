@@ -1,0 +1,35 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/04/09 01:22:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 2:>                                                        (0 + 23) / 23][Stage 2:==>                                                      (1 + 22) / 23][Stage 3:>                                                          (0 + 1) / 1]                                                                                [Stage 11:>                                                       (0 + 23) / 23][Stage 11:==>                                                     (1 + 22) / 23][Stage 12:>                                                         (0 + 1) / 1]                                                                                [Stage 16:>                                                       (0 + 23) / 23][Stage 16:==>                                                     (1 + 22) / 23][Stage 17:>                                                         (0 + 1) / 1]                                                                                [Stage 31:=============================>                            (1 + 1) / 2]                                                                                [Stage 32:>                                                       (0 + 23) / 23][Stage 32:==>                                                     (1 + 22) / 23][Stage 33:>                                                         (0 + 1) / 1]                                                                                [validate_results] top_products: matched=True expected_rows=42660 actual_rows=42660
+[validate_results] funnel_metrics: matched=True expected_rows=3059 actual_rows=3059
+[validate_results] anomaly_windows: matched=True expected_rows=9263 actual_rows=9263
+[validate_results] category_hotness: matched=True expected_rows=199495 actual_rows=199495
+26/04/09 01:23:26 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-6487f4bc-d518-40ac-a04b-06ef6d7f31a4. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-6487f4bc-d518-40ac-a04b-06ef6d7f31a4
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:174)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)

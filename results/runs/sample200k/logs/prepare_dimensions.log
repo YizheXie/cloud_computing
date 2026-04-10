@@ -1,0 +1,6 @@
+[prepare_dimensions] scanning /home/momo/cloudcomputing/data/raw/retailrocket/item_properties_part1.csv
+[prepare_dimensions] scanning /home/momo/cloudcomputing/data/raw/retailrocket/item_properties_part2.csv
+[prepare_dimensions] scanned 3,000,000 rows from item_properties_part2.csv; kept 116,878 category rows
+[prepare_dimensions] scanned 6,000,000 rows from item_properties_part2.csv; kept 234,068 category rows
+[prepare_dimensions] wrote 417,053 item-category rows to /home/momo/cloudcomputing/data/raw/retailrocket/item_categories.csv
+[prepare_dimensions] processed 20,275,902 total rows and 788,214 category rows

@@ -1,0 +1,46 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/04/09 16:46:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 2:>                                                        (0 + 23) / 23][Stage 2:==>                                                      (1 + 22) / 23][Stage 2:=====================================>                   (15 + 8) / 23][Stage 4:>                                                          (0 + 8) / 8][Stage 7:>                                                          (0 + 8) / 8]                                                                                [Stage 8:>                                                        (0 + 23) / 23][Stage 8:==>                                                      (1 + 22) / 23][Stage 8:==========================>                             (11 + 12) / 23]                                                                                [Stage 11:>                                                       (0 + 23) / 23][Stage 11:==>                                                     (1 + 22) / 23][Stage 11:====================================>                   (15 + 8) / 23][Stage 13:>                                                         (0 + 8) / 8][Stage 13:>                 (0 + 8) / 8][Stage 14:>                 (0 + 8) / 8][Stage 14:>                                                         (0 + 8) / 8][Stage 18:>                                                         (0 + 8) / 8]                                                                                [Stage 19:=============================>                            (1 + 1) / 2]                                                                                [Stage 21:>                                                       (0 + 23) / 23][Stage 21:==>                                                     (1 + 22) / 23][Stage 21:=====================>                                  (9 + 14) / 23][Stage 21:=========================================>              (17 + 6) / 23]                                                                                [validate_results] top_products: matched=True expected_rows=564663 actual_rows=564663
+[validate_results] funnel_metrics: matched=True expected_rows=39739 actual_rows=39739
+[validate_results] anomaly_windows: matched=True expected_rows=126600 actual_rows=126600
+[validate_results] category_hotness: matched=True expected_rows=2807563 actual_rows=2807563
+26/04/09 16:50:42 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-a4a8fe0f-729e-4b77-b057-5b0851eda5dc/pyspark-2f6e972b-ea7b-4413-9b2e-9913e6a0a204. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-a4a8fe0f-729e-4b77-b057-5b0851eda5dc/pyspark-2f6e972b-ea7b-4413-9b2e-9913e6a0a204
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:166)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: Cannot run program "rm": error=0, Failed to exec spawn helper: pid: 210336, signal: 1
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:162)
+	... 25 more
+Caused by: java.io.IOException: error=0, Failed to exec spawn helper: pid: 210336, signal: 1
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:244)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)
+	... 27 more

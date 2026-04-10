@@ -1,0 +1,5 @@
+[export_result_tables] wrote /home/momo/cloudcomputing/results/runs/sample200k_v2/tables/top_products_latest.csv from batch_id=000009
+[export_result_tables] wrote /home/momo/cloudcomputing/results/runs/sample200k_v2/tables/funnel_metrics_latest.csv from batch_id=000009
+[export_result_tables] wrote /home/momo/cloudcomputing/results/runs/sample200k_v2/tables/anomaly_windows_latest.csv from batch_id=000009
+[export_result_tables] wrote /home/momo/cloudcomputing/results/runs/sample200k_v2/tables/category_hotness_latest.csv from batch_id=000009
+[export_result_tables] wrote /home/momo/cloudcomputing/results/runs/sample200k_v2/tables/performance_summary.csv
